@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101321"/><stop offset="1" stop-color="#242b48"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a5f36c"/><stop offset="1" stop-color="#8b8cff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#9ba9cb"><path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M100 0V630M200 0V630M300 0V630M400 0V630M500 0V630M600 0V630M700 0V630M800 0V630M900 0V630M1000 0V630M1100 0V630"/></g>
+  <circle cx="1020" cy="140" r="230" fill="#8b8cff" opacity=".12"/>
+  <circle cx="180" cy="560" r="190" fill="#a5f36c" opacity=".08"/>
+  <text x="100" y="170" fill="#a5f36c" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="6">AI &amp; SOFTWARE DEVELOPER</text>
+  <text x="96" y="295" fill="#f2f4fb" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Lokesh Amarthaluri</text>
+  <text x="100" y="370" fill="url(#accent)" font-family="Arial, sans-serif" font-size="43" font-weight="700">Turning ideas into useful software.</text>
+  <text x="100" y="455" fill="#a3abc1" font-family="Arial, sans-serif" font-size="24">Applied AI · Backend Engineering · Intelligent Automation</text>
+  <rect x="100" y="510" width="74" height="5" rx="2.5" fill="#a5f36c"/>
+  <text x="100" y="565" fill="#a3abc1" font-family="Arial, sans-serif" font-size="19">lokeshamarthaluri.github.io/portfolio</text>
+</svg>
