@@ -64,4 +64,5 @@ const dg=document.getElementById('dg'),dc=document.getElementById('dc');
 document.querySelectorAll('.cert').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');dc.innerHTML='';if(i){const c=document.createElement('img');c.src=i.src;c.alt=b.dataset.t;dc.appendChild(c)}const p=document.createElement('p');p.textContent=b.dataset.t;dc.appendChild(p);dg.showModal()});
 document.getElementById('cl').onclick=()=>dg.close();
 dg.addEventListener('click',e=>{if(e.target===dg)dg.close()});
-</script></body></html>
+</script><!-- Trigger GitHub Pages deployment -->
+</body></html>
